@@ -1,0 +1,1 @@
+![JunkFileFinder](Capture.png)
